@@ -1,0 +1,1 @@
+{"name":"edza-staging-wrapper","version":"1.0.0","private":true,"engines":{"node":"22.x"},"scripts":{"start":"cd edza-site && npm start","build":"cat archive/part-*.b64 | base64 -d > website.zip && unzip -oq website.zip && cd edza-site && npm install && npm run build"}}

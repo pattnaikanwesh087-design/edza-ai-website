@@ -1,2 +1,2 @@
-# Edza AI website staging
-Original website archive is transferred in numbered base64 chunks, assembled during the staging build. No production DNS changes.
+# Edza AI staging
+The exact original website ZIP is stored in archive/ as numbered base64 chunks. The Render build reconstructs and extracts it. Production DNS remains unchanged.
